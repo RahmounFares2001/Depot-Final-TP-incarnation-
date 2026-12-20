@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Op2_Talking_Manutention
+  m_Controller: {fileID: 9100000, guid: f4760e6f73e84b24380470c5a7a154e5, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: a63e2b53b1091034ba4bc641200748e0, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 064b4091be193ef40b483176226d6e65, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 8e767624d21c0ec4d8df6bf9bed7a3a6, type: 3}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6e0918901164ffe448a12b193439b83d, type: 3}
+    m_OverrideClip: {fileID: 0}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 8f990335cf8b07f439f6ab8eb382d3c3, type: 3}
+    m_OverrideClip: {fileID: 0}
